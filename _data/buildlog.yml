@@ -5,10 +5,12 @@
 # state: current | planned | done | milestone
 title: Differential-drive AGV navigation stack
 url: /projects/1_agv_nav_stack/
-status: Public source · clean-clone verified
+status: v0.1.0 released
+release_url: https://github.com/zy13027/agv-ros2-sim/releases/tag/v0.1.0
+replay_url: https://github.com/zy13027/agv-ros2-sim/releases/download/v0.1.0/agv-demo.mp4
 repository_checked_on: "2026-12-17"
 verified_on: "13 October 2026"
-summary: Gazebo Harmonic simulation with EKF localisation and Nav2. All 30 nominal navigation goals completed without obstacle contacts. The source and benchmark summaries are public. A tagged release and public replay are pending.
+summary: The AGV reached all 30 nominal goals in Gazebo Harmonic without touching an obstacle. The replay shows three routes and how the AGV stops when LiDAR data drops out.
 stack: ROS 2 Jazzy · Nav2 · robot_localization · ros2_control · Gazebo Harmonic
 
 steps:
@@ -39,6 +41,6 @@ steps:
   - when: 13 Oct 2026
     what: Local 150-second measured-data replay documented
     state: done
-  - when: Next
-    what: Publish a tagged GitHub release and the measured-data replay
+  - when: 17 Dec 2026
+    what: Released v0.1.0 with a 150-second replay of recorded simulation data
     state: current

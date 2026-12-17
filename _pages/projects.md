@@ -77,6 +77,7 @@ nav_order: 2
             </li>
           {% endfor %}
         </ol>
+        <p class="zy-small"><a href="{{ bl.release_url }}">Release notes</a> · <a href="{{ bl.replay_url }}">Download replay (MP4, 2 min 30 s)</a></p>
         <p class="zy-muted zy-small">Public repository checked on {{ bl.repository_checked_on | date: "%-d %B %Y" }}. Latest clean-clone verification: {{ bl.verified_on }}. <a href="https://github.com/zy13027/agv-ros2-sim">Public source →</a></p>
       </div>
       {% endif %}

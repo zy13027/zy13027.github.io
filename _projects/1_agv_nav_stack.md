@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Differential-drive AGV navigation stack
-description: A public differential-drive simulation with EKF localisation and Nav2. Clean-clone verified; versioned release and public demonstration pending.
+description: A differential-drive simulation with EKF localisation and Nav2. The v0.1.0 replay shows three routes and the response to LiDAR loss.
 img: assets/img/projects/agv-stack.png # raster fallback / social preview
 diagram: assets/img/projects/agv-stack.svg # served directly: a vector stays sharp at any width
 diagram_alt: "Gazebo Harmonic simulation architecture: wheel feedback and IMU feed the planar EKF; LiDAR supports SLAM Toolbox mapping or saved-map AMCL localisation and costmaps. Nav2 commands pass through Collision Monitor and the health supervisor as TwistStamped messages before reaching diff_drive_controller and the gz_ros2_control simulated joint interface; wheel-joint feedback closes the loop."
 importance: 1
 category: robotics
 featured: true
-status: Public source · clean-clone verified
+status: v0.1.0 released
 org: Personal project
 period: 2026
 stack_line: ROS 2 Jazzy · Nav2 · robot_localization (EKF) · ros2_control · Gazebo Harmonic
@@ -21,11 +21,11 @@ demonstrates:
 
 **Stack:** ROS 2 Jazzy · Nav2 · robot_localization (EKF) · ros2_control · Gazebo Harmonic
 
-**Repository checked on {{ site.data.buildlog.repository_checked_on | date: "%-d %B %Y" }}.**
-The [source and benchmark summaries](https://github.com/zy13027/agv-ros2-sim)
-are public. A tagged GitHub release is still pending. The latest recorded
-clean-clone verification was completed on 13 October 2026. A 150-second
-measured-data replay is ready locally and still awaits public release.
+**[v0.1.0]({{ site.data.buildlog.release_url }}) released on 17 December 2026** ·
+[Download replay (MP4, 2 min 30 s)]({{ site.data.buildlog.replay_url }})
+
+The replay plots recorded simulation data from the clear, corner and aisle
+routes. The final scenario shows the AGV stopping when LiDAR data drops out.
 
 An autonomy stack on a simulated differential-drive base: URDF and a
 `gz_ros2_control` simulated joint interface, wheel-odometry and IMU fusion through
@@ -57,9 +57,7 @@ Ubuntu 24.04 container on WSL2, with software rendering and runtime networking
 disabled. This was one clear-route check; the full benchmark evidence is separate.
 
 GUI/GPU operation and native Ubuntu installation remain unverified. All results
-concern simulation. The 150-second local demonstration is measured-data replay,
-not a Gazebo GUI recording, and has no verified public URL. Public JSON summaries
-are available; raw bags and workstation logs remain local.
+concern simulation. The raw bags and workstation logs remain local.
 
 **Public source and evidence**
 
@@ -70,8 +68,7 @@ are available; raw bags and workstation logs remain local.
 - [Apache-2.0 licence](https://github.com/zy13027/agv-ros2-sim/blob/279001ce614edd7995780fdfc1466d104b721b2b/LICENSE)
 
 Evidence links are pinned to public commit `279001ce614edd7995780fdfc1466d104b721b2b`.
-The README and handoff's pending-publication wording predates the confirmed
-public repository; versioned release remains pending. Maintainer:
+The README and handoff predate the release. Maintainer:
 `StrangeTiger360 <yangzinan95@163.com>`.
 
 **What it demonstrates**
@@ -91,5 +88,3 @@ public repository; versioned release remains pending. Maintainer:
 My strongest robotics work dates from 2022. Rather than claim currency, I am
 rebuilding it with the current toolchain. The simulation now has retained
 benchmark results and a verified clean clone, with public source available.
-A versioned release and public demonstration / artefact publishing are the
-remaining release steps.

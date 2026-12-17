@@ -61,6 +61,7 @@ layout: default
           </div>
           <h2 id="zy-building-title" class="zy-h2"><a href="{{ bl.url | relative_url }}">{{ bl.title }}</a></h2>
           <p class="zy-muted">{{ bl.summary }}</p>
+          <p class="zy-small"><a href="{{ bl.release_url }}">Release notes</a> · <a href="{{ bl.replay_url }}">Download replay (MP4, 2 min 30 s)</a></p>
           <p class="zy-muted zy-small">Public repository checked on {{ bl.repository_checked_on | date: "%-d %B %Y" }}. Latest clean-clone verification: {{ bl.verified_on }}.</p>
         </div>
         <div class="zy-mono zy-stackline">{{ bl.stack }}</div>
