@@ -21,11 +21,11 @@ demonstrates:
 
 **Stack:** ROS 2 Jazzy · Nav2 · robot_localization (EKF) · ros2_control · Gazebo Harmonic
 
-**Status as of 24 November 2026:** public source is available. The latest recorded
-clean-clone verification was completed on 13 October 2026.
-The [repository](https://github.com/zy13027/agv-ros2-sim) is available; no versioned
-GitHub release or tag has been published. Public demonstration and artefact
-publishing remain pending.
+**Repository checked on {{ site.data.buildlog.repository_checked_on | date: "%-d %B %Y" }}.**
+The [source and benchmark summaries](https://github.com/zy13027/agv-ros2-sim)
+are public. A tagged GitHub release is still pending. The latest recorded
+clean-clone verification was completed on 13 October 2026. A 150-second
+measured-data replay is ready locally and still awaits public release.
 
 An autonomy stack on a simulated differential-drive base: URDF and a
 `gz_ros2_control` simulated joint interface, wheel-odometry and IMU fusion through
