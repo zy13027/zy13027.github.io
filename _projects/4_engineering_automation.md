@@ -37,10 +37,9 @@ verify mechanically, deploy to hardware. The same argument applies to a robot
 cell as to a production machine, and it is the workflow that Process Simulate and
 Isaac Sim exist to serve.
 
-**Result**
-
-&lt;Quantify: authoring time before → after, defects caught pre-dispatch, projects
-using the toolchain.&gt;
+See [Siemens Engineering MCP]({{ '/projects/6_siemens_engineering_mcp/' | relative_url }})
+for a public project that applies preview, compilation and readback to bounded
+TIA Portal engineering changes.
 
 ---
 

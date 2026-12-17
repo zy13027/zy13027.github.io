@@ -70,6 +70,19 @@ nav_order: 5
   </div>
 </div>
 
+<h2 class="zy-mono zy-label zy-label-gap">公开项目</h2>
+
+<div class="zy-zh-projects">
+{%- assign public_projects = site.projects | where: "show_on_zh", true | sort: "importance" -%}
+{%- for p in public_projects %}
+  <a class="zy-zh-project zy-zh-lab" href="{{ p.url | relative_url }}">
+    <div class="zy-mono zy-row-cat">{{ p.zh_category }}</div>
+    <h3 class="zy-h3">{{ p.zh_title }}</h3>
+    <p class="zy-muted">{{ p.zh_blurb }}</p>
+  </a>
+{%- endfor %}
+</div>
+
 <h2 class="zy-mono zy-label zy-label-gap">交互式学习笔记</h2>
 
 <p class="zy-muted">学习这些系统时制作的单页交互式笔记——仿真与现场指南，全部在浏览器本地运行。页面内容为英文。</p>

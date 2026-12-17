@@ -8,7 +8,7 @@ nav_order: 2
 ---
 
 {%- assign featured = site.projects | where: "featured", true | first -%}
-{%- assign shipped = site.projects | where_exp: "p", "p.featured != true" | sort: "importance" -%}
+{%- assign selected = site.projects | where_exp: "p", "p.featured != true" | sort: "importance" -%}
 {%- assign bl = site.data.buildlog -%}
 
 <div class="zy-projects">
@@ -16,7 +16,7 @@ nav_order: 2
   <header class="zy-page-head">
     <div class="zy-eyebrow">Projects</div>
     <h1 class="zy-h1 zy-h1-page">{{ page.description }}</h1>
-    <p class="zy-lede zy-lede-page">One project in progress, built in public. Three from four years of shipping motion control on production machines.</p>
+    <p class="zy-lede zy-lede-page">Robot simulation, industrial motion control and engineering tools. Public repositories are linked from the project pages.</p>
   </header>
 
   {% if featured %}
@@ -85,9 +85,9 @@ nav_order: 2
   {% endif %}
 
   <section class="zy-shipped">
-    <h2 class="zy-mono zy-label">Shipped</h2>
+    <h2 class="zy-mono zy-label">Selected projects</h2>
     <div class="zy-rows">
-      {% for p in shipped %}
+      {% for p in selected %}
         <a class="zy-row" href="{{ p.url | relative_url }}">
           <div class="zy-mono zy-row-meta">
             <div class="zy-row-cat">{{ p.category }}</div>
@@ -102,7 +102,7 @@ nav_order: 2
         </a>
       {% endfor %}
     </div>
-    <p class="zy-faint zy-small">Siemens and Geely entries describe techniques only — no customer projects, source files or proprietary material.</p>
+    <p class="zy-faint zy-small">The industry case studies describe engineering techniques. The repository links point to public projects.</p>
   </section>
 
 </div>
