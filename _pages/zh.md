@@ -24,6 +24,12 @@ nav_order: 5
 
 <p>我正在把重心移回机器人方向。工业伺服控制与机器人运动控制本质上是同一门学科的两套词汇——轨迹规划、闭环位置控制、多轴协调运动，以及传感器失效或轴在运动过程中发生故障时系统应当如何响应。</p>
 
+<h2 class="zy-mono zy-label">近况</h2>
+
+<ul class="zy-list">
+  <li class="zy-list-row"><span class="zy-mono zy-list-when">2026 年 12 月</span><span>我的参赛项目获得西门子 AI CAMP 2026 优秀奖（Excellence Award），项目奖金为人民币 1,000 元。</span></li>
+</ul>
+
 <h2 class="zy-mono zy-label">进行中</h2>
 
 <div class="zy-card zy-zh-card">
